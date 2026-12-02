@@ -1,12 +1,15 @@
 #[allow(dead_code, unused_variables)]
 use std::{time::Instant, env::args};
 mod dec01;
+mod dec02;
 
 fn main() {
     
     let functions = [
         dec01::part1,
         dec01::part2,
+        dec02::part1,
+        dec02::part2,
         ].to_vec();
 
     let args: Vec<String> = args().collect();
