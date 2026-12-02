@@ -5,9 +5,9 @@ use std::collections::HashMap;
 pub fn part1() -> usize {
     let sorted_ids = get_ids_by_occurence();
     let len = sorted_ids.len();
-    sorted_ids.get(len.wrapping_sub(1)).unwrap()
-    *sorted_ids.get(len.wrapping_sub(2)).unwrap()
-    *sorted_ids.get(len.wrapping_sub(3)).unwrap()
+    sorted_ids.get(len - 1).unwrap()
+    *sorted_ids.get(len - 2).unwrap()
+    *sorted_ids.get(len - 3).unwrap()
 }
 
 /// correct answer is 143638748
@@ -26,17 +26,15 @@ fn get_ids_by_occurence() -> Vec<usize> {
         let kv = ids.get(&id);
 
         let mut occs: usize = 1;
-
         if let Some(_occs) = kv {
             occs = *_occs + 1;
         }
         ids.insert(id, occs);
-
     }
 
     let mut id_vec:Vec<usize> = ids
         .into_iter()
-        .map(|id| id.0)
+        .map(|(k, _v)| k)
         .collect();
 
     id_vec.sort();
