@@ -1,7 +1,7 @@
 use std::fs::read_to_string;
 use std::collections::HashSet;
 
-/// correct answer is 281965740
+/// correct answer is 368
 pub fn part1() -> usize {
     let input = read_to_string("src/in/dec03.in").unwrap();
     let forrest: Vec<&str> = input.lines().collect();
@@ -42,7 +42,7 @@ pub fn part1() -> usize {
    
 }
 
-/// correct answer is 143638748
+/// correct answer is 2072
 pub fn part2() -> usize {
     let input = read_to_string("src/in/dec03.in").unwrap();
     let forrest: Vec<&str> = input.lines().collect();
