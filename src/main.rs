@@ -3,6 +3,7 @@ use std::{time::Instant, env::args};
 mod dec01;
 mod dec02;
 mod dec03;
+mod dec04;
 
 fn main() {
     
@@ -13,6 +14,8 @@ fn main() {
         dec02::part2,
         dec03::part1,
         dec03::part2,
+        dec04::part1,
+        dec04::part2,
         ].to_vec();
 
     let args: Vec<String> = args().collect();
